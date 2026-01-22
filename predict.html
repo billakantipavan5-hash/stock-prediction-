@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Predict Stock Price</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <h2>📈 Stock Price Predictor</h2>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="predict.html">Predict</a>
+    <a href="about.html">About</a>
+  </div>
+</div>
+
+<div class="container">
+
+  <h2>Upload Stock CSV File</h2>
+  <input type="file" id="csvFile" accept=".csv">
+  <br><br>
+  <button onclick="loadCSV()">Load Data</button>
+
+  <h3 id="csvStatus"></h3>
+
+  <hr>
+
+  <h2>Last 5 Prices (Auto-filled)</h2>
+  <input type="number" id="p1" placeholder="Day 1 Price">
+  <input type="number" id="p2" placeholder="Day 2 Price">
+  <input type="number" id="p3" placeholder="Day 3 Price">
+  <input type="number" id="p4" placeholder="Day 4 Price">
+  <input type="number" id="p5" placeholder="Day 5 Price">
+
+  <br><br>
+  <button onclick="predictPrice()">Predict Next Price</button>
+
+  <h3 id="result"></h3>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
